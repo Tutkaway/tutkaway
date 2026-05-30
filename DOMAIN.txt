@@ -1,1 +1,1 @@
-tutka.duckdns.org:8080
+tutkaway.duckdns.org:8080
